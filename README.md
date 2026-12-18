@@ -141,17 +141,45 @@ AI development tools were used during the development process to assist with app
 
 The generated code and suggestions were reviewed and tested before being incorporated into the project.
 
-### Code0 Usage
+## Code0 Usage
 
-Document 3–5 actual Code0 activities here, including:
+Code0 was used as an AI-assisted development tool during the development and review of ExpenseWise. It helped with understanding the project architecture, reviewing code, analyzing database models, and identifying potential improvements.
 
-- Task performed using Code0.
-- How Code0 assisted.
-- What was independently verified.
-- Final outcome.
+### Activities Performed
 
-*Only include activities actually performed using Code0.*
+**1. Project Architecture Review**
+- **Task:** Analyze the overall MERN application architecture.
+- **How Code0 Helped:** Assisted in understanding the frontend, backend, API communication, and database organization.
+- **Independent Verification:** Reviewed React components, Express routes, controllers, and MongoDB models.
+- **Outcome:** Improved understanding of the application's architecture and component responsibilities.
 
+**2. Backend API Review**
+- **Task:** Review Express API routes and controller implementation.
+- **How Code0 Helped:** Assisted in understanding how incoming requests are processed and responses are returned.
+- **Independent Verification:** Checked route definitions, controller functions, and service methods.
+- **Outcome:** Gained a clearer understanding of the backend request-response flow.
+
+**3. Database Model Analysis**
+- **Task:** Examine MongoDB schemas and their structure.
+- **How Code0 Helped:** Assisted in understanding database models, their fields, and data organization.
+- **Independent Verification:** Inspected Mongoose schema definitions and verified how application data is stored.
+- **Outcome:** Improved understanding of database design and data management.
+
+**4. Frontend and Backend Integration Review**
+- **Task:** Analyze communication between the React frontend and Express backend.
+- **How Code0 Helped:** Assisted in tracing API requests and understanding how frontend components use backend responses.
+- **Independent Verification:** Reviewed Axios configurations, API service files, and corresponding backend endpoints.
+- **Outcome:** Developed a better understanding of full-stack integration.
+
+**5. Code Quality Review**
+- **Task:** Review selected parts of the application for possible improvements.
+- **How Code0 Helped:** Assisted in identifying potential code quality issues and suggesting improvements.
+- **Independent Verification:** Examined the relevant source code and tested application functionality.
+- **Outcome:** Improved understanding of code readability, maintainability, and debugging practices.
+
+### Responsible Use of AI
+
+Code0 was used as an assisting tool rather than a replacement for development and testing. Its suggestions were reviewed, and application functionality was independently verified before accepting changes.
 ## Future Improvements
 
 - Export transactions to CSV or PDF.
